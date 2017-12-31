@@ -12,7 +12,7 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 
 Some thoughts on ordering the work.
 
-## 0.9.0 Support?
+## 0.9.0 (Support?)
 ### Fix bugs that cause incorrect application behaviour
 
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
@@ -48,7 +48,7 @@ Fix user interface for v1.0.0
 - [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
 - [129](https://github.com/ODIQueensland/data-curator/issues/129) Make Description box in Column Properties larger
 
-## v1.0.0 Sign Application 
+## v1.0.0 Sign Application (Support)
 
 - [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies 
 - [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
