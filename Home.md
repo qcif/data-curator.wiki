@@ -44,8 +44,8 @@ Data validation not correct:
 - [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
 Fix user interface for v1.0.0
-- [321](https://github.com/ODIQueensland/data-curator/issues/321) Side and Bottom panel should push (not cover) main content 
-- [317](https://github.com/ODIQueensland/data-curator/issues/317) Error message styling in Package Properties
+- [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
+- [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
 - [129](https://github.com/ODIQueensland/data-curator/issues/129) Make Description box in Column Properties larger
 
 ## v1.0.0 Sign Application 
