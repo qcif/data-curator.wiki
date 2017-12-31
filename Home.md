@@ -12,36 +12,55 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 
 Some thoughts on ordering the work.
 
-### Fix bugs that cause application errors
+### 1. Fix bugs that cause application errors
 
-- #298 https://github.com/ODIQueensland/data-curator/issues/298
-- 189
-- 263
-- 258
-- 314
--
+- [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
+- [189](https://github.com/ODIQueensland/data-curator/issues/189)
+- [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
+- 
 
-## Support specification better
+## 2. Fix bugs that can create an invalid data package (with comma separated value file)
 
-- 109
-- 110
-- 324
+Unable to correctly enter properties: 
+- [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern values for date/time types
+- [325](https://github.com/ODIQueensland/data-curator/issues/325) Unable to remove Primary Key
 
+Properties not validated: 
+- [314](https://github.com/ODIQueensland/data-curator/issues/314) Validate RDF Type property as a URI
+- [320](https://github.com/ODIQueensland/data-curator/issues/320) Validate Source properties
+- [258](https://github.com/ODIQueensland/data-curator/issues/258) Require values for Constraints
 
-## Fix bugs that create invalid data package
+Properties not exported correctly:
+- [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
+- [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
 
-- 108
-- 311
-- 272
-- 302
-- 301
-- 209
+Data validation not correct:
+- [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint not tested
+- [272](https://github.com/ODIQueensland/data-curator/issues/272) Validation does not check that Primary Key is unique
+- [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship not validated
+
+## 2. Fix bugs that can create invalid data package (with other separated value files)
+
+- [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter
+- [218](https://github.com/ODIQueensland/data-curator/issues/218) TSV file in exported Data Package should have correct format and CSV Dialect
+
+### 3. Support Frictionless Data specification better
+
+- [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean Values
+- [324](https://github.com/ODIQueensland/data-curator/issues/324) Contributors
+- [110](https://github.com/ODIQueensland/data-curator/issues/110) Bare Number
+- [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
+
+### 4. Improve user interface
+
+- [](https://github.com/ODIQueensland/data-curator/issues/) 
+- [](https://github.com/ODIQueensland/data-curator/issues/)
 
 ## Defer due to coming changes 
 
-- 141
-- 201
-- 3
+- [141](https://github.com/ODIQueensland/data-curator/issues/141)
+- [201](https://github.com/ODIQueensland/data-curator/issues/201)
+- [3](https://github.com/ODIQueensland/data-curator/issues/3)
 
 ## Dependencies 
 
@@ -52,11 +71,11 @@ Some thoughts on ordering the work.
 
 ## V2 Features 
 
-- 3
-- 277
-- 276
-- 206
-- 201
-- 204
-- 205
-- 275
+- [3](https://github.com/ODIQueensland/data-curator/issues/3)
+- [277](https://github.com/ODIQueensland/data-curator/issues/277)
+- [276](https://github.com/ODIQueensland/data-curator/issues/276)
+- [206](https://github.com/ODIQueensland/data-curator/issues/206)
+- [201](https://github.com/ODIQueensland/data-curator/issues/201)
+- [204](https://github.com/ODIQueensland/data-curator/issues/204)
+- [205](https://github.com/ODIQueensland/data-curator/issues/205)
+- [275](https://github.com/ODIQueensland/data-curator/issues/275)
