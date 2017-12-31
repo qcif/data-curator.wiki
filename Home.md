@@ -27,15 +27,15 @@ Unable to correctly enter properties:
 
 Properties not validated: 
 
+- [258](https://github.com/ODIQueensland/data-curator/issues/258) Validate that Constraints have associated values
 - [314](https://github.com/ODIQueensland/data-curator/issues/314) Validate RDF Type property as a URI
 - [320](https://github.com/ODIQueensland/data-curator/issues/320) Validate Source properties
-- [258](https://github.com/ODIQueensland/data-curator/issues/258) Validate that Constraints have associated values
 
 Properties not exported correctly:
 
+- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
 - [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
 - [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
-- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
 
 Data validation not correct:
 
@@ -59,7 +59,13 @@ Data validation not correct:
 - [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
 - [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
 
-## v1.1.0 Set Preferences
+## v1.1.0 Display Validation Errors
+
+- [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
+- [279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel
+- [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
+
+## v1.2.0 Set Preferences and CSV Dialects
 
 Add new properties that are set in Preferences (CSV Dialect, Contributor): 
 
@@ -68,11 +74,10 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor):
 - [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
 - [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
-## v1.2.0 Display Validation Errors
+Consider other properties that may be stored in Preferences:
 
-- [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
-- [279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel
-- [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
+- CKAN API key for session 
+- Default open / save directory 
 
 ## v1.3.0  Increase unit test coverage
 
@@ -87,6 +92,8 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor):
 - [205](https://github.com/ODIQueensland/data-curator/issues/205) Create lookup table from column
 
 ## v1.6.0  Validate Foreign Keys across data packages
+
+Dependent on external changes.
 
 - [277](https://github.com/ODIQueensland/data-curator/issues/277) Validate Foreign Keys across data packages
 - [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json
@@ -110,40 +117,46 @@ Do late as changes are coming to Electron
 - [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
 - Missing values at field level - possible changes in specification
 
-## Other candidate releases
+## v2.0.0
 
-### Import Column Properties
+- acceptance tests passed
+- code signed
 
-- [206](https://github.com/ODIQueensland/data-curator/issues/206) Import Column Properties.  
+## Other release candidates
 
 ### Validate Column  
  
 - [276](https://github.com/ODIQueensland/data-curator/issues/276) Validate Column 
 
-### Miscellaneous 
+### User Interface 
 
 - [285](https://github.com/ODIQueensland/data-curator/issues/285) Open file from Finder/Explorer in Data Curator by default
 - [304](https://github.com/ODIQueensland/data-curator/issues/304) Open datapackage.zip bug
 - [351](https://github.com/ODIQueensland/data-curator/issues/351) refine panel transitions
+- add some UI refinements from below
 
-## Suggest move to backlog / support 
+### Import Column Properties
 
-- [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
+- [206](https://github.com/ODIQueensland/data-curator/issues/206) Import Column Properties.  
+
+## Suggest move to backlog / support
+ 
+- [318](https://github.com/ODIQueensland/data-curator/issues/318) Latin character support
 - [316](https://github.com/ODIQueensland/data-curator/issues/316) On Opening a file, set Table Property name
 - [154](https://github.com/ODIQueensland/data-curator/issues/154) Toggle Headers and Sort (or remove sort feature)
-- [318](https://github.com/ODIQueensland/data-curator/issues/318) Latin character support
-- [126](https://github.com/ODIQueensland/data-curator/issues/126) Invoke About Data Curator when app minimised causes 
+- [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
+- [126](https://github.com/ODIQueensland/data-curator/issues/126) Invoke About Data Curator when app minimised causes error
 
 User interface refinements:
 
-- [326](https://github.com/ODIQueensland/data-curator/issues/326) Change user interface for license(s)
-- [67](https://github.com/ODIQueensland/data-curator/issues/67) Close Tab using menu item or keyboard shortcut does not work
+- [310](https://github.com/ODIQueensland/data-curator/issues/310) Unhelpful Export error message
 - [105](https://github.com/ODIQueensland/data-curator/issues/105) Move cursor to constrain value input on selecting constraint
-- [273](https://github.com/ODIQueensland/data-curator/issues/273) Enable Next Tab and Previous Tab in Window Menu
+- [326](https://github.com/ODIQueensland/data-curator/issues/326) Change user interface for license(s)
 - [220](https://github.com/ODIQueensland/data-curator/issues/220) Previous Column Property tooltip not displayed
 - [132](https://github.com/ODIQueensland/data-curator/issues/132) Make on-screen Product Name "Data Curator" 
 - [134](https://github.com/ODIQueensland/data-curator/issues/134) Guess Column Properties behaviour 
-- [310](https://github.com/ODIQueensland/data-curator/issues/310) Unhelpful Export error message 
+- [273](https://github.com/ODIQueensland/data-curator/issues/273) Enable Next Tab and Previous Tab in Window Menu 
+- [67](https://github.com/ODIQueensland/data-curator/issues/67) Close Tab using menu item or keyboard shortcut does not work
 
 Quit and Close refinements
 - [68](https://github.com/ODIQueensland/data-curator/issues/68) Close Tab doesn't warn that changes are unsaved
