@@ -12,7 +12,7 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 
 Some thoughts on ordering the work.
 
-## 0.9.0 
+## 0.9.0 Support?
 ### Fix bugs that cause incorrect application behaviour
 
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
