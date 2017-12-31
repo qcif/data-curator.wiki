@@ -106,47 +106,48 @@ Do late as changes coming to Electron
 - Missing values at field level - possible changes in specification
 
 ## Other candidate releases
+
 ### Import Column Properties
 
-- [206](https://github.com/ODIQueensland/data-curator/issues/206)
+- [206](https://github.com/ODIQueensland/data-curator/issues/206) Import Column Properties.  
 
 ### Validate Column  
  
-- [276](https://github.com/ODIQueensland/data-curator/issues/276)
+- [276](https://github.com/ODIQueensland/data-curator/issues/276) Validate Column 
 
 ### Miscellaneous 
 
-- [351](https://github.com/ODIQueensland/data-curator/issues/351) 
+- [285](https://github.com/ODIQueensland/data-curator/issues/285) Open file from Finder/Explorer in Data Curator by default
+- [304](https://github.com/ODIQueensland/data-curator/issues/304) Open datapackage.zip bug
+- [351](https://github.com/ODIQueensland/data-curator/issues/351) refine panel transitions
 
-## Suggest move to backlog
+## Suggest move to backlog / support 
 
 - [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
-- [316](https://github.com/ODIQueensland/data-curator/issues/316) 
-- [266](https://github.com/ODIQueensland/data-curator/issues/266) 
-- [304](https://github.com/ODIQueensland/data-curator/issues/304) or 0.9.0.?
-- [154](https://github.com/ODIQueensland/data-curator/issues/154) 
-- [105](https://github.com/ODIQueensland/data-curator/issues/105) 
-- [318](https://github.com/ODIQueensland/data-curator/issues/318)
-- [126](https://github.com/ODIQueensland/data-curator/issues/126) 
+- [316](https://github.com/ODIQueensland/data-curator/issues/316) On Opening a file, set Table Property name
+- [154](https://github.com/ODIQueensland/data-curator/issues/154) Toggle Headers and Sort (or remove sort feature)
+- [318](https://github.com/ODIQueensland/data-curator/issues/318) Latin character support
+- [126](https://github.com/ODIQueensland/data-curator/issues/126) Invoke About Data Curator when app minimised causes 
 
-Display Validation errors:
-- [281](https://github.com/ODIQueensland/data-curator/issues/281) 
-- [278](https://github.com/ODIQueensland/data-curator/issues/278) 
+User interface refinements:
 
-Quit and Close refinements
-- [68](https://github.com/ODIQueensland/data-curator/issues/68) 
-- [117](https://github.com/ODIQueensland/data-curator/issues/117) 
-- [116](https://github.com/ODIQueensland/data-curator/issues/116) 
-- [119](https://github.com/ODIQueensland/data-curator/issues/119) 
-
-User interface refinements
-- [351](https://github.com/ODIQueensland/data-curator/issues/351) 
 - [326](https://github.com/ODIQueensland/data-curator/issues/326) 
 - [67](https://github.com/ODIQueensland/data-curator/issues/67) 
+- [105](https://github.com/ODIQueensland/data-curator/issues/105) Move cursor to constrain value input on selecting constraint
 - [273](https://github.com/ODIQueensland/data-curator/issues/273) 
 - [220](https://github.com/ODIQueensland/data-curator/issues/220) 
 - [132](https://github.com/ODIQueensland/data-curator/issues/132) 
 - [328](https://github.com/ODIQueensland/data-curator/issues/328) 
 - [134](https://github.com/ODIQueensland/data-curator/issues/134)
-- [310](https://github.com/ODIQueensland/data-curator/issues/310)  
+- [310](https://github.com/ODIQueensland/data-curator/issues/310)
+
+Quit and Close refinements
+- [68](https://github.com/ODIQueensland/data-curator/issues/68) 
+- [117](https://github.com/ODIQueensland/data-curator/issues/117) 
+- [116](https://github.com/ODIQueensland/data-curator/issues/116) 
+- [119](https://github.com/ODIQueensland/data-curator/issues/119)   
  
+Display Validation errors:
+
+- [281](https://github.com/ODIQueensland/data-curator/issues/281) 
+- [278](https://github.com/ODIQueensland/data-curator/issues/278) 
