@@ -18,7 +18,6 @@ Some thoughts on ordering the work.
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
 - [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
 - [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
-- [321](https://github.com/ODIQueensland/data-curator/issues/321)
 
 ### Fix bugs that can create an invalid data package (with comma separated value file)
 
