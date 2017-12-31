@@ -17,6 +17,7 @@ Some thoughts on ordering the work.
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
 - [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
 - [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
+- [321](https://github.com/ODIQueensland/data-curator/issues/321)
 
 ### 2. Fix bugs that can create an invalid data package (with comma separated value file)
 
@@ -34,7 +35,7 @@ Properties not exported correctly:
 
 - [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
 - [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
-- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written correctly to datapackage.json 
+- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
 
 Data validation not correct:
 
@@ -42,29 +43,45 @@ Data validation not correct:
 - [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
 - [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
-### 3. Sign Application
+Fix user interface for v1.0.0
+- [321](https://github.com/ODIQueensland/data-curator/issues/321) Side and Bottom panel should push (not cover) main content 
+- [317](https://github.com/ODIQueensland/data-curator/issues/317) Error message styling in Package Properties
 
+### 3. Sign Application v1.0.0
+
+- [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies 
 - [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
 - [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
 
-### 4. New Features 
+### 4. Set Preferences
 
-#### Set Preferences
+Add new properties that are set in Preferences (CSV Dialect, Contributor): 
 
-Add new properties that are set in Preferences (CSV Dialect, Contributor)
 - [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter in Table Properties
 - [218](https://github.com/ODIQueensland/data-curator/issues/218) TSV file in exported Data Package should have correct format and CSV Dialect
 - [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
+
+Set Preferences: 
+
 - [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
-####
+### 5. Validation
+
+- [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
+- [279](https://github.com/ODIQueensland/data-curator/issues/279) 
+- [280](https://github.com/ODIQueensland/data-curator/issues/280) 
+
+### 6. 
+
+### 7.
+
 - [277](https://github.com/ODIQueensland/data-curator/issues/277)
 - [276](https://github.com/ODIQueensland/data-curator/issues/276)
 - [206](https://github.com/ODIQueensland/data-curator/issues/206)
 - [201](https://github.com/ODIQueensland/data-curator/issues/201)
 - [204](https://github.com/ODIQueensland/data-curator/issues/204)
 - [205](https://github.com/ODIQueensland/data-curator/issues/205)
-- [275](https://github.com/ODIQueensland/data-curator/issues/275)
+
 - [3](https://github.com/ODIQueensland/data-curator/issues/3)
 
 ### 5. Support Frictionless Data specification better
@@ -76,7 +93,8 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor)
 
 ### 6. Improve user interface
 
-- [](https://github.com/ODIQueensland/data-curator/issues/) 
+- [351](https://github.com/ODIQueensland/data-curator/issues/351) 
+
 - [](https://github.com/ODIQueensland/data-curator/issues/)
 
 ## Defer implementation to late in project due to coming changes 
