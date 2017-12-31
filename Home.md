@@ -43,10 +43,15 @@ Data validation not correct:
 - [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
 - [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
-Fix user interface for v1.0.0
+### Fix user interface for v1.0.0
+
 - [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
 - [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
 - [129](https://github.com/ODIQueensland/data-curator/issues/129) Make Description box in Column Properties larger
+- [327](https://github.com/ODIQueensland/data-curator/issues/327) READY - Header Row Shortcut
+- [323](https://github.com/ODIQueensland/data-curator/issues/323) READY - Column Property Styling
+- [268](https://github.com/ODIQueensland/data-curator/issues/268) READY - About menu appears twice
+
 
 ## v1.0.0 Sign Application (Support)
 
@@ -66,37 +71,37 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor):
 ## v1.2.0 Display Validation Errors
 
 - [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
-- [279](https://github.com/ODIQueensland/data-curator/issues/279) 
-- [280](https://github.com/ODIQueensland/data-curator/issues/280) 
+- [279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel
+- [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
 
 ## v1.3.0  Increase unit test coverage
 
-- [283](https://github.com/ODIQueensland/data-curator/issues/283)
+- [283](https://github.com/ODIQueensland/data-curator/issues/283) Increase unit test coverage
 
 ## v1.4.0  Create Enum Constraint from Column
 
-- [204](https://github.com/ODIQueensland/data-curator/issues/204)
+- [204](https://github.com/ODIQueensland/data-curator/issues/204) Create Enum Constraint from Column
 
 ## v1.5.0  Create lookup table from column
 
-- [205](https://github.com/ODIQueensland/data-curator/issues/205)
+- [205](https://github.com/ODIQueensland/data-curator/issues/205) Create lookup table from column
 
-## v1.6.0  Foreign Keys across data packages
+## v1.6.0  Validate Foreign Keys across data packages
 
-- [277](https://github.com/ODIQueensland/data-curator/issues/277)
+- [277](https://github.com/ODIQueensland/data-curator/issues/277) Validate Foreign Keys across data packages
+- [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json
 
 ## v1.7.0  CKAN Integration
 
-Dependent on https://github.com/frictionlessdata/ckanext-datapackager/issues/63
+Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-datapackager/issues/63) changes
 
-- [3](https://github.com/ODIQueensland/data-curator/issues/3)
-- [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json
+- [3](https://github.com/ODIQueensland/data-curator/issues/3) CKAN Integration
 
 ## v1.8.0  Check for updates
 
-Do late as changes coming to Electron
+Do late as changes are coming to Electron
 
-- [201](https://github.com/ODIQueensland/data-curator/issues/201)
+- [201](https://github.com/ODIQueensland/data-curator/issues/201) Check for updates
 
 ## v1.9.0  Support Frictionless Data specification better
 
@@ -131,23 +136,22 @@ Do late as changes coming to Electron
 
 User interface refinements:
 
-- [326](https://github.com/ODIQueensland/data-curator/issues/326) 
-- [67](https://github.com/ODIQueensland/data-curator/issues/67) 
+- [326](https://github.com/ODIQueensland/data-curator/issues/326) Change user interface for license(s)
+- [67](https://github.com/ODIQueensland/data-curator/issues/67) Close Tab using menu item or keyboard shortcut does not work
 - [105](https://github.com/ODIQueensland/data-curator/issues/105) Move cursor to constrain value input on selecting constraint
-- [273](https://github.com/ODIQueensland/data-curator/issues/273) 
-- [220](https://github.com/ODIQueensland/data-curator/issues/220) 
-- [132](https://github.com/ODIQueensland/data-curator/issues/132) 
-- [328](https://github.com/ODIQueensland/data-curator/issues/328) 
-- [134](https://github.com/ODIQueensland/data-curator/issues/134)
-- [310](https://github.com/ODIQueensland/data-curator/issues/310)
+- [273](https://github.com/ODIQueensland/data-curator/issues/273) Enable Next Tab and Previous Tab in Window Menu
+- [220](https://github.com/ODIQueensland/data-curator/issues/220) Previous Column Property tooltip not displayed
+- [132](https://github.com/ODIQueensland/data-curator/issues/132) Make on-screen Product Name "Data Curator" 
+- [134](https://github.com/ODIQueensland/data-curator/issues/134) Guess Column Properties behaviour 
+- [310](https://github.com/ODIQueensland/data-curator/issues/310) Unhelpful Export error message 
 
 Quit and Close refinements
-- [68](https://github.com/ODIQueensland/data-curator/issues/68) 
-- [117](https://github.com/ODIQueensland/data-curator/issues/117) 
-- [116](https://github.com/ODIQueensland/data-curator/issues/116) 
-- [119](https://github.com/ODIQueensland/data-curator/issues/119)   
+- [68](https://github.com/ODIQueensland/data-curator/issues/68) Close Tab doesn't warn that changes are unsaved
+- [117](https://github.com/ODIQueensland/data-curator/issues/117) Quit (some work unsaved) behaviour doesn't match acceptance test
+- [116](https://github.com/ODIQueensland/data-curator/issues/116) Quit (all work saved) behaviour doesn't match acceptance test
+- [119](https://github.com/ODIQueensland/data-curator/issues/119) Close Window specification  
  
 Display Validation errors:
 
-- [281](https://github.com/ODIQueensland/data-curator/issues/281) 
-- [278](https://github.com/ODIQueensland/data-curator/issues/278) 
+- [281](https://github.com/ODIQueensland/data-curator/issues/281) Download error list
+- [278](https://github.com/ODIQueensland/data-curator/issues/278) Display total number of errors found 
