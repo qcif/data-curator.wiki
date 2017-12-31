@@ -8,18 +8,19 @@ Issues that may be addressed in the next series of sprints leading up to v2.0.0 
 
 Issues we don't plan to address are in the [backlog](https://github.com/ODIQueensland/data-curator/issues?q=is%3Aissue+milestone%3ABacklog). Contributions to address these issues are very welcome
 
-## Sequencing
+# Sequencing
 
 Some thoughts on ordering the work.
 
-### 1. Fix bugs that cause incorrect application behaviour
+## 0.9.0 
+### Fix bugs that cause incorrect application behaviour
 
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
 - [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
 - [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
 - [321](https://github.com/ODIQueensland/data-curator/issues/321)
 
-### 2. Fix bugs that can create an invalid data package (with comma separated value file)
+### Fix bugs that can create an invalid data package (with comma separated value file)
 
 Unable to correctly enter properties: 
 - [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern format values for date/time types
@@ -46,66 +47,78 @@ Data validation not correct:
 Fix user interface for v1.0.0
 - [321](https://github.com/ODIQueensland/data-curator/issues/321) Side and Bottom panel should push (not cover) main content 
 - [317](https://github.com/ODIQueensland/data-curator/issues/317) Error message styling in Package Properties
+- [129](https://github.com/ODIQueensland/data-curator/issues/129) Make Description box in Column Properties larger
 
-### 3. Sign Application v1.0.0
+## v1.0.0 Sign Application 
 
 - [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies 
 - [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
 - [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
 
-### 4. Set Preferences
+## v1.1.0 Set Preferences
 
 Add new properties that are set in Preferences (CSV Dialect, Contributor): 
 
 - [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter in Table Properties
 - [218](https://github.com/ODIQueensland/data-curator/issues/218) TSV file in exported Data Package should have correct format and CSV Dialect
 - [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
-
-Set Preferences: 
-
 - [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
-### 5. Validation
+Move to Backlog:
+- [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
+
+## v1.2.0 Display Validation Errors
 
 - [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
 - [279](https://github.com/ODIQueensland/data-curator/issues/279) 
 - [280](https://github.com/ODIQueensland/data-curator/issues/280) 
 
-### 6. 
+Suggest move to backlog
 
-### 7.
+- [281](https://github.com/ODIQueensland/data-curator/issues/281) 
+- [278](https://github.com/ODIQueensland/data-curator/issues/278) 
+
+## v1.3.0  Increase unit test coverage
+
+- [283](https://github.com/ODIQueensland/data-curator/issues/283)
+
+## v1.4.0  Create Enum Constraint from Column
+
+- [204](https://github.com/ODIQueensland/data-curator/issues/204)
+
+## v1.5.0  Create lookup table from column
+
+- [205](https://github.com/ODIQueensland/data-curator/issues/205)
+
+## v1.6.0  Foreign Keys across data packages
 
 - [277](https://github.com/ODIQueensland/data-curator/issues/277)
-- [276](https://github.com/ODIQueensland/data-curator/issues/276)
-- [206](https://github.com/ODIQueensland/data-curator/issues/206)
-- [201](https://github.com/ODIQueensland/data-curator/issues/201)
-- [204](https://github.com/ODIQueensland/data-curator/issues/204)
-- [205](https://github.com/ODIQueensland/data-curator/issues/205)
+
+## v1.7.0  Publish Data Package to CKAN
 
 - [3](https://github.com/ODIQueensland/data-curator/issues/3)
 
-### 5. Support Frictionless Data specification better
+## v1.8.0  Check for updates
+
+- [201](https://github.com/ODIQueensland/data-curator/issues/201)
+
+## v1.9.0  Support Frictionless Data specification better
 
 - [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean Values
 - [110](https://github.com/ODIQueensland/data-curator/issues/110) Bare Number
 - [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
 - Do late due to possible changes in specification
 
-### 6. Improve user interface
+## Other candidate releases
+### Import Column Properties
+
+- [206](https://github.com/ODIQueensland/data-curator/issues/206)
+- [284](https://github.com/ODIQueensland/data-curator/issues/284)
+
+### Validate Column  
+ 
+- [276](https://github.com/ODIQueensland/data-curator/issues/276)
+
+### Miscellaneous 
 
 - [351](https://github.com/ODIQueensland/data-curator/issues/351) 
-
-- [](https://github.com/ODIQueensland/data-curator/issues/)
-
-## Defer implementation to late in project due to coming changes 
-
-- [141](https://github.com/ODIQueensland/data-curator/issues/141) Only one missing value tested in validation
-- [201](https://github.com/ODIQueensland/data-curator/issues/201) Check for updates
-- [3](https://github.com/ODIQueensland/data-curator/issues/3) Publish to CKAN
-
-## Dependencies 
-
-- do 324 before 202 because contributors in set preferences
-- do 282, 218 before 202 Because CSV dialect set in preferences 
-- Do 202 before 203
-- Do 204 before 205
