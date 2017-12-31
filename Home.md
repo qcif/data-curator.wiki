@@ -63,19 +63,11 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor):
 - [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
 - [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
-Move to Backlog:
-- [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
-
 ## v1.2.0 Display Validation Errors
 
 - [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
 - [279](https://github.com/ODIQueensland/data-curator/issues/279) 
 - [280](https://github.com/ODIQueensland/data-curator/issues/280) 
-
-Suggest move to backlog
-
-- [281](https://github.com/ODIQueensland/data-curator/issues/281) 
-- [278](https://github.com/ODIQueensland/data-curator/issues/278) 
 
 ## v1.3.0  Increase unit test coverage
 
@@ -125,3 +117,36 @@ Do late as changes coming to Electron
 ### Miscellaneous 
 
 - [351](https://github.com/ODIQueensland/data-curator/issues/351) 
+
+## Suggest move to backlog
+
+- [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
+- [316](https://github.com/ODIQueensland/data-curator/issues/316) 
+- [266](https://github.com/ODIQueensland/data-curator/issues/266) 
+- [304](https://github.com/ODIQueensland/data-curator/issues/304) or 0.9.0.?
+- [154](https://github.com/ODIQueensland/data-curator/issues/154) 
+- [105](https://github.com/ODIQueensland/data-curator/issues/105) 
+- [318](https://github.com/ODIQueensland/data-curator/issues/318)
+- [126](https://github.com/ODIQueensland/data-curator/issues/126) 
+
+Display Validation errors:
+- [281](https://github.com/ODIQueensland/data-curator/issues/281) 
+- [278](https://github.com/ODIQueensland/data-curator/issues/278) 
+
+Quit and Close refinements
+- [68](https://github.com/ODIQueensland/data-curator/issues/68) 
+- [117](https://github.com/ODIQueensland/data-curator/issues/117) 
+- [116](https://github.com/ODIQueensland/data-curator/issues/116) 
+- [119](https://github.com/ODIQueensland/data-curator/issues/119) 
+
+User interface refinements
+- [351](https://github.com/ODIQueensland/data-curator/issues/351) 
+- [326](https://github.com/ODIQueensland/data-curator/issues/326) 
+- [67](https://github.com/ODIQueensland/data-curator/issues/67) 
+- [273](https://github.com/ODIQueensland/data-curator/issues/273) 
+- [220](https://github.com/ODIQueensland/data-curator/issues/220) 
+- [132](https://github.com/ODIQueensland/data-curator/issues/132) 
+- [328](https://github.com/ODIQueensland/data-curator/issues/328) 
+- [134](https://github.com/ODIQueensland/data-curator/issues/134)
+- [310](https://github.com/ODIQueensland/data-curator/issues/310)  
+ 
