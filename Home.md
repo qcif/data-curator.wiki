@@ -12,66 +12,52 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 
 Some thoughts on ordering the work.
 
-### 1. Fix bugs that cause application errors
+### 1. Fix bugs that cause incorrect application behaviour
 
-- [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
-- [189](https://github.com/ODIQueensland/data-curator/issues/189)
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
-- 
+- [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
+- [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
 
-## 2. Fix bugs that can create an invalid data package (with comma separated value file)
+### 2. Fix bugs that can create an invalid data package (with comma separated value file)
 
 Unable to correctly enter properties: 
-- [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern values for date/time types
+- [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern format values for date/time types
 - [325](https://github.com/ODIQueensland/data-curator/issues/325) Unable to remove Primary Key
 
 Properties not validated: 
+
 - [314](https://github.com/ODIQueensland/data-curator/issues/314) Validate RDF Type property as a URI
 - [320](https://github.com/ODIQueensland/data-curator/issues/320) Validate Source properties
-- [258](https://github.com/ODIQueensland/data-curator/issues/258) Require values for Constraints
+- [258](https://github.com/ODIQueensland/data-curator/issues/258) Validate that Constraints have associated values
 
 Properties not exported correctly:
+
 - [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
 - [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
+- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written correctly to datapackage.json 
 
 Data validation not correct:
-- [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint not tested
-- [272](https://github.com/ODIQueensland/data-curator/issues/272) Validation does not check that Primary Key is unique
-- [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship not validated
 
-## 2. Fix bugs that can create invalid data package (with other separated value files)
+- [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint is not validated
+- [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
+- [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
-- [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter
+### 3. Sign Application
+
+- [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
+- [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
+
+### 4. New Features 
+
+#### Set Preferences
+
+Add new properties that are set in Preferences (CSV Dialect, Contributor)
+- [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter in Table Properties
 - [218](https://github.com/ODIQueensland/data-curator/issues/218) TSV file in exported Data Package should have correct format and CSV Dialect
+- [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
+- [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
-### 3. Support Frictionless Data specification better
-
-- [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean Values
-- [324](https://github.com/ODIQueensland/data-curator/issues/324) Contributors
-- [110](https://github.com/ODIQueensland/data-curator/issues/110) Bare Number
-- [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
-
-### 4. Improve user interface
-
-- [](https://github.com/ODIQueensland/data-curator/issues/) 
-- [](https://github.com/ODIQueensland/data-curator/issues/)
-
-## Defer due to coming changes 
-
-- [141](https://github.com/ODIQueensland/data-curator/issues/141)
-- [201](https://github.com/ODIQueensland/data-curator/issues/201)
-- [3](https://github.com/ODIQueensland/data-curator/issues/3)
-
-## Dependencies 
-
-- do 324 before 202 because contributors in set preferences
-- do 282, 218 before 202 Because CSV dialect set in preferences 
-- Do 202 before 203
-- Do 204 before 205
-
-## V2 Features 
-
-- [3](https://github.com/ODIQueensland/data-curator/issues/3)
+####
 - [277](https://github.com/ODIQueensland/data-curator/issues/277)
 - [276](https://github.com/ODIQueensland/data-curator/issues/276)
 - [206](https://github.com/ODIQueensland/data-curator/issues/206)
@@ -79,3 +65,29 @@ Data validation not correct:
 - [204](https://github.com/ODIQueensland/data-curator/issues/204)
 - [205](https://github.com/ODIQueensland/data-curator/issues/205)
 - [275](https://github.com/ODIQueensland/data-curator/issues/275)
+- [3](https://github.com/ODIQueensland/data-curator/issues/3)
+
+### 5. Support Frictionless Data specification better
+
+- [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean Values
+- [110](https://github.com/ODIQueensland/data-curator/issues/110) Bare Number
+- [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
+- Do late due to possible changes in specification
+
+### 6. Improve user interface
+
+- [](https://github.com/ODIQueensland/data-curator/issues/) 
+- [](https://github.com/ODIQueensland/data-curator/issues/)
+
+## Defer implementation to late in project due to coming changes 
+
+- [141](https://github.com/ODIQueensland/data-curator/issues/141) Only one missing value tested in validation
+- [201](https://github.com/ODIQueensland/data-curator/issues/201) Check for updates
+- [3](https://github.com/ODIQueensland/data-curator/issues/3) Publish to CKAN
+
+## Dependencies 
+
+- do 324 before 202 because contributors in set preferences
+- do 282, 218 before 202 Because CSV dialect set in preferences 
+- Do 202 before 203
+- Do 204 before 205
