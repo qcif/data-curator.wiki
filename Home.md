@@ -93,11 +93,16 @@ Suggest move to backlog
 
 - [277](https://github.com/ODIQueensland/data-curator/issues/277)
 
-## v1.7.0  Publish Data Package to CKAN
+## v1.7.0  CKAN Integration
+
+Dependent on https://github.com/frictionlessdata/ckanext-datapackager/issues/63
 
 - [3](https://github.com/ODIQueensland/data-curator/issues/3)
+- [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json
 
 ## v1.8.0  Check for updates
+
+Do late as changes coming to Electron
 
 - [201](https://github.com/ODIQueensland/data-curator/issues/201)
 
@@ -106,13 +111,12 @@ Suggest move to backlog
 - [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean Values
 - [110](https://github.com/ODIQueensland/data-curator/issues/110) Bare Number
 - [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
-- Do late due to possible changes in specification
+- Missing values at field level - possible changes in specification
 
 ## Other candidate releases
 ### Import Column Properties
 
 - [206](https://github.com/ODIQueensland/data-curator/issues/206)
-- [284](https://github.com/ODIQueensland/data-curator/issues/284)
 
 ### Validate Column  
  
