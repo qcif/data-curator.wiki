@@ -133,7 +133,7 @@ Do late as changes are coming to Electron
 - [285](https://github.com/ODIQueensland/data-curator/issues/285) Open file from Finder/Explorer in Data Curator by default
 - [304](https://github.com/ODIQueensland/data-curator/issues/304) Open datapackage.zip bug
 - [351](https://github.com/ODIQueensland/data-curator/issues/351) refine panel transitions
-- add some [UI refinements](#user-interface) from below
+- add some [UI refinements](#user-interface-refinements) from below
 
 ### Import Column Properties
 
