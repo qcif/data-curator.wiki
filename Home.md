@@ -149,7 +149,7 @@ Do late as changes are coming to Electron
 
 - [206](https://github.com/ODIQueensland/data-curator/issues/206) Import Column Properties.  
 
-## Suggest move to backlog / support
+## Suggest move to [backlog](https://github.com/ODIQueensland/data-curator/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog) or [support](https://github.com/ODIQueensland/data-curator/issues?q=is%3Aopen+is%3Aissue+milestone%3Asupport)
  
 - [318](https://github.com/ODIQueensland/data-curator/issues/318) Latin character support
 - [316](https://github.com/ODIQueensland/data-curator/issues/316) On Opening a file, set Table Property name
