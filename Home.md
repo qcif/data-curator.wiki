@@ -133,7 +133,14 @@ Do late as changes are coming to Electron
 - [285](https://github.com/ODIQueensland/data-curator/issues/285) Open file from Finder/Explorer in Data Curator by default
 - [304](https://github.com/ODIQueensland/data-curator/issues/304) Open datapackage.zip bug
 - [351](https://github.com/ODIQueensland/data-curator/issues/351) refine panel transitions
-- add some [UI refinements](#user-interface-refinements) from below
+- [310](https://github.com/ODIQueensland/data-curator/issues/310) Unhelpful Export error message
+- [105](https://github.com/ODIQueensland/data-curator/issues/105) Move cursor to constrain value input on selecting constraint
+- [326](https://github.com/ODIQueensland/data-curator/issues/326) Change user interface for license(s)
+- [220](https://github.com/ODIQueensland/data-curator/issues/220) Previous Column Property tooltip not displayed
+- [132](https://github.com/ODIQueensland/data-curator/issues/132) Make on-screen Product Name "Data Curator" 
+- [134](https://github.com/ODIQueensland/data-curator/issues/134) Guess Column Properties behaviour 
+- [273](https://github.com/ODIQueensland/data-curator/issues/273) Add Menu Item for Next Tab and Previous Tab 
+- [67](https://github.com/ODIQueensland/data-curator/issues/67) Add Menu Item for Close Tab
 
 ### Import Column Properties
 
@@ -146,17 +153,6 @@ Do late as changes are coming to Electron
 - [154](https://github.com/ODIQueensland/data-curator/issues/154) Toggle Headers and Sort (or remove sort feature)
 - [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
 - [126](https://github.com/ODIQueensland/data-curator/issues/126) Invoke About Data Curator when app minimised causes error
-
-### User interface refinements
-
-- [310](https://github.com/ODIQueensland/data-curator/issues/310) Unhelpful Export error message
-- [105](https://github.com/ODIQueensland/data-curator/issues/105) Move cursor to constrain value input on selecting constraint
-- [326](https://github.com/ODIQueensland/data-curator/issues/326) Change user interface for license(s)
-- [220](https://github.com/ODIQueensland/data-curator/issues/220) Previous Column Property tooltip not displayed
-- [132](https://github.com/ODIQueensland/data-curator/issues/132) Make on-screen Product Name "Data Curator" 
-- [134](https://github.com/ODIQueensland/data-curator/issues/134) Guess Column Properties behaviour 
-- [273](https://github.com/ODIQueensland/data-curator/issues/273) Add Menu Item for Next Tab and Previous Tab 
-- [67](https://github.com/ODIQueensland/data-curator/issues/67) Add Menu Item for Close Tab
 
 ### Quit and Close refinements
 - [68](https://github.com/ODIQueensland/data-curator/issues/68) Close Tab doesn't warn that changes are unsaved
