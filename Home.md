@@ -147,7 +147,7 @@ Do late as changes are coming to Electron
 - [203](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences from file
 - [126](https://github.com/ODIQueensland/data-curator/issues/126) Invoke About Data Curator when app minimised causes error
 
-User interface refinements:
+### User interface refinements
 
 - [310](https://github.com/ODIQueensland/data-curator/issues/310) Unhelpful Export error message
 - [105](https://github.com/ODIQueensland/data-curator/issues/105) Move cursor to constrain value input on selecting constraint
@@ -155,16 +155,16 @@ User interface refinements:
 - [220](https://github.com/ODIQueensland/data-curator/issues/220) Previous Column Property tooltip not displayed
 - [132](https://github.com/ODIQueensland/data-curator/issues/132) Make on-screen Product Name "Data Curator" 
 - [134](https://github.com/ODIQueensland/data-curator/issues/134) Guess Column Properties behaviour 
-- [273](https://github.com/ODIQueensland/data-curator/issues/273) Enable Next Tab and Previous Tab in Window Menu 
-- [67](https://github.com/ODIQueensland/data-curator/issues/67) Close Tab using menu item or keyboard shortcut does not work
+- [273](https://github.com/ODIQueensland/data-curator/issues/273) Add Menu Item for Next Tab and Previous Tab 
+- [67](https://github.com/ODIQueensland/data-curator/issues/67) Add Menu Item for Close Tab
 
-Quit and Close refinements
+### Quit and Close refinements
 - [68](https://github.com/ODIQueensland/data-curator/issues/68) Close Tab doesn't warn that changes are unsaved
 - [117](https://github.com/ODIQueensland/data-curator/issues/117) Quit (some work unsaved) behaviour doesn't match acceptance test
 - [116](https://github.com/ODIQueensland/data-curator/issues/116) Quit (all work saved) behaviour doesn't match acceptance test
 - [119](https://github.com/ODIQueensland/data-curator/issues/119) Close Window specification  
  
-Display Validation errors:
+### Display Validation errors:
 
 - [281](https://github.com/ODIQueensland/data-curator/issues/281) Download error list
 - [278](https://github.com/ODIQueensland/data-curator/issues/278) Display total number of errors found 
