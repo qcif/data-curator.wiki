@@ -10,7 +10,10 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 
 # Sequencing
 
-Some thoughts on ordering the work. Note that effort has not been estimated so some releases may be too big or small.
+Some thoughts on ordering releases. Note:
+
+- effort has not been estimated so some releases may be too big or small
+- three releases have external dependencies and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
 
 ## 0.9.0 (Support?)
 ### Fix bugs that cause incorrect application behaviour
