@@ -10,7 +10,7 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 
 # Sequencing
 
-Some thoughts on ordering the work.
+Some thoughts on ordering the work. Note that effort has not been estimated so some releases may be too big or small.
 
 ## 0.9.0 (Support?)
 ### Fix bugs that cause incorrect application behaviour
