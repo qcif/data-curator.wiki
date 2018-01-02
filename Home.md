@@ -106,6 +106,7 @@ Dependent on external changes.
 Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-datapackager/issues/63) changes
 
 - [3](https://github.com/ODIQueensland/data-curator/issues/3) CKAN Integration
+- [370](https://github.com/ODIQueensland/data-curator/issues/370) Generate bytes entry for table properties
 
 ## v1.8.0  Check for updates
 
