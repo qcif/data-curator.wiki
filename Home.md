@@ -109,6 +109,7 @@ Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-
 - [370](https://github.com/ODIQueensland/data-curator/issues/370) Generate bytes entry for table properties
 - support `bytes`, `keywords` to simplify upload to data.qld.gov.au
 - ~~support other properties in specification `image`, `created`, `homepage`~~
+- limit data package `name` to 2-100 characters to match the CKAN constraint
 - see https://hackmd.io/s/rkYHnQYQf
 
 ## v1.8.0  Check for updates
