@@ -107,6 +107,9 @@ Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-
 
 - [3](https://github.com/ODIQueensland/data-curator/issues/3) CKAN Integration
 - [370](https://github.com/ODIQueensland/data-curator/issues/370) Generate bytes entry for table properties
+- support `bytes`
+- support `keywords`
+- see https://hackmd.io/s/rkYHnQYQf
 
 ## v1.8.0  Check for updates
 
