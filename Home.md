@@ -120,6 +120,8 @@ Do late as changes are coming to Electron
 
 ## v1.9.0  Support Frictionless Data specification better
 
+Note some leniency in standards implementation discussed at https://github.com/frictionlessdata/implementations/issues/26  
+
 - [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean Values
 - [110](https://github.com/ODIQueensland/data-curator/issues/110) Bare Number
 - [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
