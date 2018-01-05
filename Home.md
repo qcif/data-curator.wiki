@@ -77,10 +77,17 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor):
 - [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
 - [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
-Consider other properties that may be stored in Preferences:
+Consider other properties that will simplify uploading to CKAN:
 
 - CKAN API key for session 
-- Default open / save directory 
+- Sources:
+  - `"title" : "organisation name"`   
+  - `"email" : "opendata@example.com"` 
+- Contributors:
+  - `"title": "organisation name"`
+    `"email": "opendata@example.com"`
+    `"path": "https://example.com"`
+    `"role": "author"`
 
 ## v1.3.0  Increase unit test coverage
 
