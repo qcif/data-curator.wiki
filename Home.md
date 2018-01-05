@@ -24,7 +24,13 @@ Some thoughts on ordering releases. Note:
 
 ### Fix bugs that can create an invalid data package (with comma separated value file)
 
-Unable to correctly enter properties: 
+Properties not exported correctly:
+
+- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
+- [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
+- [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
+
+Unable to correctly enter or remove properties: 
 - [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern format values for date/time types
 - [325](https://github.com/ODIQueensland/data-curator/issues/325) Unable to remove Primary Key
 
@@ -33,12 +39,6 @@ Properties not validated:
 - [258](https://github.com/ODIQueensland/data-curator/issues/258) Validate that Constraints have associated values
 - [314](https://github.com/ODIQueensland/data-curator/issues/314) Validate RDF Type property as a URI
 - [320](https://github.com/ODIQueensland/data-curator/issues/320) Validate Source properties
-
-Properties not exported correctly:
-
-- [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
-- [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
-- [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
 
 Data validation not correct:
 
