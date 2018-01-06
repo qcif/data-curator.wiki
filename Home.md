@@ -80,14 +80,23 @@ Add new properties that are set in Preferences (CSV Dialect, Contributor):
 Consider other properties that will simplify uploading to CKAN:
 
 - CKAN API key for session 
-- Sources:
-  - `"title" : "organisation name"`   
-  - `"email" : "opendata@example.com"` 
-- Contributors:
-  - `"title": "organisation name"`
-    `"email": "opendata@example.com"`
-    `"path": "https://example.com"`
-    `"role": "author"`
+- [see Data Packager #59](https://github.com/frictionlessdata/ckanext-datapackager/issues/59) resolution for properties below:
+  - Sources: 
+    - `"title" : "organisation name"`   
+    - `"email" : "opendata@example.com"` 
+  - Contributors (author):
+    - `"title": "organisation name"`
+    -  `"email": "opendata@example.com"`
+    - `"path": "https://example.com"`
+    - `"role": "author"`
+  - Contributors (maintainer):
+    - `"title": "organisation name"`
+    - `"email": "opendata@example.com"`
+    - `"path": "https://example.com"`
+    - `"role": "maintainer"`
+
+
+
 
 ## v1.3.0  Increase unit test coverage
 
