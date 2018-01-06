@@ -131,12 +131,12 @@ Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-
 - limit data package `name` to 2-100 characters to match the CKAN constraint
 - see https://hackmd.io/s/rkYHnQYQf
 
-This will require data.qld.gov.au to be updated to CKAN v?.? and install the following CKAN extensions:
+This will require data.qld.gov.au to install the following CKAN extensions:
 
 - Data Packager
-- Validator
+- [Validator](https://github.com/frictionlessdata/ckanext-validation)
   - Scheming and CKAN Schema for data package properties
-  - update CKAN to 2.7 or install ckanext-rq
+  - update CKAN to 2.7 or install ckanext-rq for async validation
 
 ##  v1.8.0 Check for updates :sparkles: 
 
