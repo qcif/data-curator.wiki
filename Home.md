@@ -15,14 +15,14 @@ Some thoughts on ordering releases. Note:
 - effort has not been estimated so some releases may be too big or small
 - two releases have external dependencies :warning: and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
 
-## 0.9.0 (support?)
-### Fix bugs that cause incorrect application behaviour  :bug:
+## 0.9.0 (support?) :bug:
+### Fix bugs that cause incorrect application behaviour  
 
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
 - [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
 - [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
 
-### Fix bugs that can create an invalid data package (with comma separated value file) :bug:
+### Fix bugs that can create an invalid data package (with comma separated value file) 
 
 Properties not exported correctly:
 
@@ -46,7 +46,7 @@ Data validation not correct:
 - [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
 - [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
-### Fix user interface for v1.0.0  :bug:
+### Fix user interface for v1.0.0  
 
 - [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
 - [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
