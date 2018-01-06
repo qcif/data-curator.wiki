@@ -16,13 +16,13 @@ Some thoughts on ordering releases. Note:
 - three releases have external dependencies and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
 
 ## 0.9.0 (Support?)
-### Fix bugs that cause incorrect application behaviour
+### :bug: Fix bugs that cause incorrect application behaviour
 
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
 - [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
 - [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
 
-### Fix bugs that can create an invalid data package (with comma separated value file)
+### :bug: Fix bugs that can create an invalid data package (with comma separated value file)
 
 Properties not exported correctly:
 
@@ -46,7 +46,7 @@ Data validation not correct:
 - [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
 - [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
-### Fix user interface for v1.0.0
+### :bug: Fix user interface for v1.0.0
 
 - [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
 - [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
@@ -56,19 +56,19 @@ Data validation not correct:
 - [268](https://github.com/ODIQueensland/data-curator/issues/268) READY - About menu appears twice
 
 
-## v1.0.0 Sign Application (Support)
+## 🔑 v1.0.0 Sign Application (Support)
 
 - [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies 
 - [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
 - [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
 
-## v1.1.0 Display Validation Errors
+## ✨ v1.1.0 Display Validation Errors
 
 - [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
 - [279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel
 - [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
 
-## v1.2.0 Set Preferences and CSV Dialects
+## :sparkles: v1.2.0 Set Preferences and CSV Dialects
 
 Add new properties that are set in Preferences (CSV Dialect, Contributor): 
 
@@ -98,19 +98,19 @@ Consider other properties that will simplify uploading to CKAN:
 
 
 
-## v1.3.0  Increase unit test coverage
+## v1.3.0 ✅ Increase unit test coverage
 
 - [283](https://github.com/ODIQueensland/data-curator/issues/283) Increase unit test coverage
 
-## v1.4.0  Create Enum Constraint from Column
+## v1.4.0 :sparkles: Create Enum Constraint from Column
 
 - [204](https://github.com/ODIQueensland/data-curator/issues/204) Create Enum Constraint from Column
 
-## v1.5.0  Create lookup table from column
+## v1.5.0 :sparkles:  Create lookup table from column
 
 - [205](https://github.com/ODIQueensland/data-curator/issues/205) Create lookup table from column
 
-## v1.6.0  Validate Foreign Keys across data packages
+## v1.6.0 :sparkles: Validate Foreign Keys across data packages
 
 Dependent on changes to tableschema.js 
 
@@ -120,7 +120,7 @@ Dependent on ckanext-datapackager [proposed changes 1..6](https://hackmd.io/s/rk
 
 - [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json. This can be a contingency for the CKAN extension not being implemented to provide a datapackage.zip. Currently it only provides a datapackage.json that references the data via URL.
 
-## v1.7.0  CKAN Integration
+## v1.7.0  :sparkles: CKAN Integration
 
 Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-datapackager/issues/63) changes
 
@@ -131,13 +131,13 @@ Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-
 - limit data package `name` to 2-100 characters to match the CKAN constraint
 - see https://hackmd.io/s/rkYHnQYQf
 
-## v1.8.0  Check for updates
+## :sparkles: v1.8.0  Check for updates
 
 Do late as changes are coming to Electron
 
 - [201](https://github.com/ODIQueensland/data-curator/issues/201) Check for updates
 
-## v1.9.0  Support Frictionless Data specification better
+## v1.9.0 :sparkles: Support Frictionless Data specification better
 
 Note some leniency in standards implementation discussed at https://github.com/frictionlessdata/implementations/issues/26  
 
@@ -146,7 +146,7 @@ Note some leniency in standards implementation discussed at https://github.com/f
 - [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
 - Missing values at field level - possible changes in specification
 
-## v2.0.0
+## :key: v2.0.0 🏁 
 
 - acceptance tests passed
 - code signed
