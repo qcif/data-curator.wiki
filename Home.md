@@ -112,9 +112,12 @@ Consider other properties that will simplify uploading to CKAN:
 
 ## v1.6.0  Validate Foreign Keys across data packages
 
-Dependent on external changes.
+Dependent on changes to tableschema.js 
 
 - [277](https://github.com/ODIQueensland/data-curator/issues/277) Validate Foreign Keys across data packages
+
+Dependent on ckanext-datapackager [proposed changes 1..6](https://hackmd.io/s/rkYHnQYQf#implementation-approach)
+
 - [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json. This can be a contingency for the CKAN extension not being implemented to provide a datapackage.zip. Currently it only provides a datapackage.json that references the data via URL.
 
 ## v1.7.0  CKAN Integration
