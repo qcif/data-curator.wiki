@@ -13,9 +13,9 @@ Issues we don't plan to address are in the [backlog](https://github.com/ODIQueen
 Some thoughts on ordering releases. Note:
 
 - effort has not been estimated so some releases may be too big or small
-- three releases have external dependencies and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
+- two releases have external dependencies :warning: and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
 
-## 0.9.0 (Support?)
+## 0.9.0 (support?)
 ### Fix bugs that cause incorrect application behaviour  :bug:
 
 - [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
@@ -56,7 +56,7 @@ Data validation not correct:
 - [268](https://github.com/ODIQueensland/data-curator/issues/268) READY - About menu appears twice
 
 
-##  v1.0.0 Sign Application (Support) :key:
+##  v1.0.0 Sign Application (support) :key:
 
 - [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies 
 - [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
