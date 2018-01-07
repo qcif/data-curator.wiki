@@ -149,7 +149,7 @@ Note some leniency in standards implementation discussed at https://github.com/f
 - [ ] [110](https://github.com/ODIQueensland/data-curator/issues/110) Integer - bareNumber
 - [ ] [374](https://github.com/ODIQueensland/data-curator/issues/374) Number- decimalChar, groupChar, bareNumber
 - [ ] [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
-- [ ] Missing values at field level - possible changes in specification. See 
+- [ ] Missing values at field level - possible changes in specification. See https://github.com/frictionlessdata/specs/issues/551
 
 ## v2.0.0 :key:  🏁 
 
