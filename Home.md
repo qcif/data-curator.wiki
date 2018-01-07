@@ -14,6 +14,7 @@ Some thoughts on ordering releases. Note:
 
 - effort has not been estimated so some releases may be too big or small
 - two releases have external dependencies :warning: and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
+- the answers to some [questions](https://github.com/ODIQueensland/data-curator/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3Af%3AQuestion+) may influence scope
 
 ## 0.9.0 (support?) :bug:
 ### Fix bugs that cause incorrect application behaviour  
