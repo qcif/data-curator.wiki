@@ -132,10 +132,10 @@ Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-
 
 This will require data.qld.gov.au to install the following CKAN extensions:
 
-- Data Packager
+- [Data Packager](https://github.com/frictionlessdata/ckanext-datapackager)
 - [Validator](https://github.com/frictionlessdata/ckanext-validation)
-  - Scheming and CKAN Schema for data package properties
-  - update CKAN to 2.7 or install ckanext-rq for async validation
+  - [Scheming](https://github.com/ckan/ckanext-scheming) and CKAN Schema for data package properties
+  - update CKAN to 2.7 or install [ckanext-rq](https://github.com/ckan/ckanext-rq) for async validation
 
 ##  v1.8.0 Check for updates :sparkles: 
 
