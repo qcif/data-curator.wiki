@@ -60,7 +60,7 @@ Data validation not correct:
 
 ##  v1.0.0 Sign Application (support) :key:
 
-- [ ] [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies 
+- [ ] [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies (especially TableSchema.js and DataPacakge.js)
 - [ ] [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
 - [ ] [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
 
