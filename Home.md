@@ -16,7 +16,7 @@ Some thoughts on ordering releases. Note:
 - two releases have external dependencies :warning: and if these cannot be coordinated then [other release candidates](#other-release-candidates) may be considered
 - the answers to some [questions](https://github.com/ODIQueensland/data-curator/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3Af%3AQuestion+) may influence scope
 
-## 0.9.0 (support) :bug:
+## 0.9.0 :bug:
 ### Fix bugs that cause incorrect application behaviour  
 
 - [ ] [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
