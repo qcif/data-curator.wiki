@@ -121,7 +121,7 @@ and in preparation for downloading data packages from CKAN
 
 ## v1.7.0 CKAN Integration :sparkles: :warning:
 
-Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-datapackager/issues/63) changes
+Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-datapackager/issues/63) changes. 
 
 - [ ] [3](https://github.com/ODIQueensland/data-curator/issues/3) CKAN Integration
 - [ ] [370](https://github.com/ODIQueensland/data-curator/issues/370) Generate bytes entry for table properties
@@ -136,6 +136,11 @@ This will require data.qld.gov.au to install the following CKAN extensions:
 - [Validator](https://github.com/frictionlessdata/ckanext-validation)
   - [Scheming](https://github.com/ckan/ckanext-scheming) and CKAN Schema for data package properties
   - update CKAN to 2.7 or install [ckanext-rq](https://github.com/ckan/ckanext-rq) for async validation
+
+See also: 
+
+- [Gitter](https://gitter.im/frictionlessdata/chat?at=5a4ea3530cef4fed2ebeed58) request for guidance
+- [CKAN](https://ckan.org/2017/12/15/call-for-contributions-ckanext-datapackager-extension/) call for contributions
 
 ##  v1.8.0 Check for updates :sparkles: 
 
