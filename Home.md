@@ -67,7 +67,7 @@ Data validation not correct:
 ## v1.1.0 Display Validation Errors :sparkles:
 
 - [ ] [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
-- [ ] [279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel
+- [ ] ~~[279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel~~
 - [ ] [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
 
 ## v1.2.0 Set Preferences and CSV Dialects  :sparkles:
