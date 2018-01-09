@@ -44,7 +44,7 @@ Properties not validated:
 
 Data validation not correct:
 
-- [ ] [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint is not validated
+- [ ] [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint is not validated. (Could be a tableschema.js shortcoming)
 - [ ] [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
 - [ ] [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
