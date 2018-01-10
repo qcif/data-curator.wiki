@@ -100,6 +100,7 @@ Consider other properties that will simplify uploading to CKAN:
 ## v1.3.0 Increase unit test coverage :white_check_mark:
 
 - [ ] [283](https://github.com/ODIQueensland/data-curator/issues/283) Increase unit test coverage
+- [ ] one end-to-end test
 
 ## v1.4.0 Create Enum Constraint from Column :sparkles:
 
