@@ -1,7 +1,7 @@
+Note: Github milestones and issue have been updated to reflect this initial plan. This will change over time.
+
 
 # Sequencing
-
-10 Jan 2018
 
 Some thoughts on ordering releases. Note:
 
