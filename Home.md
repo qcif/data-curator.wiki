@@ -170,6 +170,12 @@ Note some leniency in standards implementation discussed at https://github.com/f
  
 - [ ] [276](https://github.com/ODIQueensland/data-curator/issues/276) Validate Column 
 
+### Misc
+
+- [ ] saving session or datapackage.json (WIP)
+- [ ] performance
+- [ ] find and replace 
+
 ### User Interface 
 
 - [ ] [285](https://github.com/ODIQueensland/data-curator/issues/285) Open file from Finder/Explorer in Data Curator by default
