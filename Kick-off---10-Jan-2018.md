@@ -41,7 +41,7 @@ Data validation not correct:
 - [x] [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
 - [x] [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
-### Fix user interface for v1.0.0  
+### Fix user interface 
 
 - [x] [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
 - [x] [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
@@ -51,26 +51,26 @@ Data validation not correct:
 - [x] [268](https://github.com/ODIQueensland/data-curator/issues/268) READY - About menu appears twice
 
 
-##  v1.0.0 Sign Application (support) :key:
+##  Sign Application (support) :key:
 
-- [ ] [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies (especially TableSchema.js and DataPacakge.js)
-- [ ] [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
-- [ ] [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
+- [x] [365](https://github.com/ODIQueensland/data-curator/issues/365) Update dependencies (especially TableSchema.js and DataPacakge.js)
+- [x] [274](https://github.com/ODIQueensland/data-curator/issues/274) Windows 
+- [x] [111](https://github.com/ODIQueensland/data-curator/issues/111) macOS
 
-## v1.1.0 Display Validation Errors :sparkles:
+## Display Validation Errors :sparkles:
 
-- [ ] [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
-- [ ] ~~[279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel~~
-- [ ] [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
+- [x] [275](https://github.com/ODIQueensland/data-curator/issues/275) Highlight validation errors
+- [x] ~~[279](https://github.com/ODIQueensland/data-curator/issues/279) Resizable bottom panel~~
+- [x] [280](https://github.com/ODIQueensland/data-curator/issues/280) Link error message to cell
 
-## v1.2.0 Set Preferences and CSV Dialects  :sparkles:
+## Set Preferences and CSV Dialects  :sparkles:
 
 Add new properties that are set in Preferences (CSV Dialect, Contributor): 
 
-- [ ] [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter in Table Properties
-- [ ] [218](https://github.com/ODIQueensland/data-curator/issues/218) TSV file in exported Data Package should have correct format and CSV Dialect
-- [ ] [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
-- [ ] [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
+- [x] [282](https://github.com/ODIQueensland/data-curator/issues/282) CSV Dialect support for header and delimiter in Table Properties
+- [x] [218](https://github.com/ODIQueensland/data-curator/issues/218) TSV file in exported Data Package should have correct format and CSV Dialect
+- [x] [324](https://github.com/ODIQueensland/data-curator/issues/324) add Contributor properties to Data Package
+- [x] [202](https://github.com/ODIQueensland/data-curator/issues/202) Set Preferences
 
 Consider other properties that will simplify uploading to CKAN:
 
@@ -90,7 +90,7 @@ Consider other properties that will simplify uploading to CKAN:
     - `"path": "https://example.com"`
     - `"role": "maintainer"`
 
-## v1.3.0 Increase unit test coverage :white_check_mark:
+## v1.3.0 Increase unit test coverage 
 
 - [ ] [283](https://github.com/ODIQueensland/data-curator/issues/283) Increase unit test coverage
 - [ ] one end-to-end test
@@ -113,7 +113,7 @@ and in preparation for downloading data packages from CKAN
 
 - [ ] [284](https://github.com/ODIQueensland/data-curator/issues/284) Open datapackage.json. 
 
-## v1.7.0 CKAN Integration :sparkles: :warning:
+## Integration :sparkles: :warning:
 
 Dependent on [ckanext-datapackager](https://github.com/frictionlessdata/ckanext-datapackager/issues/63) changes. 
 
@@ -136,26 +136,19 @@ See also:
 - [Gitter](https://gitter.im/frictionlessdata/chat?at=5a4ea3530cef4fed2ebeed58) request for guidance
 - [CKAN](https://ckan.org/2017/12/15/call-for-contributions-ckanext-datapackager-extension/) call for contributions
 
-##  v1.8.0 Check for updates :sparkles: 
-
-Do late as changes are coming to Electron
+##  Check for updates :sparkles: 
 
 - [ ] [201](https://github.com/ODIQueensland/data-curator/issues/201) Check for updates
 
-## v1.9.0 Support Frictionless Data specification better :sparkles:
+## Support Frictionless Data specification better :sparkles:
 
 Note some leniency in standards implementation discussed at https://github.com/frictionlessdata/implementations/issues/26  
 
-- [ ] [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean - trueValues, falseValues
-- [ ] [110](https://github.com/ODIQueensland/data-curator/issues/110) Integer - bareNumber
-- [ ] [374](https://github.com/ODIQueensland/data-curator/issues/374) Number- decimalChar, groupChar, bareNumber
-- [ ] [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
+- [x] [109](https://github.com/ODIQueensland/data-curator/issues/109) Boolean - trueValues, falseValues
+- [x] [110](https://github.com/ODIQueensland/data-curator/issues/110) Integer - bareNumber
+- [x] [374](https://github.com/ODIQueensland/data-curator/issues/374) Number- decimalChar, groupChar, bareNumber
+- [x] [92](https://github.com/ODIQueensland/data-curator/issues/92) File name should match resource name
 - [ ] Missing values at field level - possible changes in specification. See https://github.com/frictionlessdata/specs/issues/551
-
-## v2.0.0 :key:  🏁 
-
-- [ ] acceptance tests passed
-- [ ] code signed
 
 ## Other release candidates
 
@@ -203,5 +196,5 @@ Note some leniency in standards implementation discussed at https://github.com/f
  
 ### Display Validation errors:
 
-- [ ] [281](https://github.com/ODIQueensland/data-curator/issues/281) Download error list
-- [ ] [278](https://github.com/ODIQueensland/data-curator/issues/278) Display total number of errors found 
+- [x] [281](https://github.com/ODIQueensland/data-curator/issues/281) Download error list
+- [x] [278](https://github.com/ODIQueensland/data-curator/issues/278) Display total number of errors found 
