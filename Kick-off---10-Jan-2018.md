@@ -12,43 +12,43 @@ Some thoughts on ordering releases. Note:
 ## 0.9.0 :bug: (funded out of v2)
 ### Fix bugs that cause incorrect application behaviour  
 
-- [ ] [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
-- [ ] [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
-- [ ] [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
+- [x] [263](https://github.com/ODIQueensland/data-curator/issues/263) Column properties not updated immediately after Guess Column Properties
+- [x] [298](https://github.com/ODIQueensland/data-curator/issues/298) Delete column does not delete column properties correctly
+- [x] [189](https://github.com/ODIQueensland/data-curator/issues/189) Next / Prev Column arrows don't recognise a column has been added
 
 ### Fix bugs that can create an invalid data package
 When these bugs are fixed, valid data packages will be produced for comma separated value files. CSV dialect support is required for tab and semi-colon separated files
 
 Properties not exported correctly:
 
-- [ ] [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
-- [ ] [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
-- [ ] [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
+- [x] [141](https://github.com/ODIQueensland/data-curator/issues/141) Missing values written incorrectly to datapackage.json 
+- [x] [301](https://github.com/ODIQueensland/data-curator/issues/301) null Foreign key properties written to datapackage.json
+- [x] [209](https://github.com/ODIQueensland/data-curator/issues/209) null Sources properties written to datapackage.json
 
 Unable to correctly enter or remove properties: 
-- [ ] [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern format values for date/time types
-- [ ] [325](https://github.com/ODIQueensland/data-curator/issues/325) Unable to remove Primary Key
+- [x] [108](https://github.com/ODIQueensland/data-curator/issues/108) Enable entry of pattern format values for date/time types
+- [x] [325](https://github.com/ODIQueensland/data-curator/issues/325) Unable to remove Primary Key
 
 Properties not validated: 
 
-- [ ] [258](https://github.com/ODIQueensland/data-curator/issues/258) Validate that Constraints have associated values
-- [ ] [314](https://github.com/ODIQueensland/data-curator/issues/314) Validate RDF Type property as a URI
-- [ ] [320](https://github.com/ODIQueensland/data-curator/issues/320) Validate Source properties
+- [x] [258](https://github.com/ODIQueensland/data-curator/issues/258) Validate that Constraints have associated values
+- [x] [314](https://github.com/ODIQueensland/data-curator/issues/314) Validate RDF Type property as a URI
+- [x] [320](https://github.com/ODIQueensland/data-curator/issues/320) Validate Source properties
 
 Data validation not correct:
 
-- [ ] [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint is not validated. (Could be a tableschema.js shortcoming)
-- [ ] [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
-- [ ] [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
+- [x] [311](https://github.com/ODIQueensland/data-curator/issues/311) Unique constraint is not validated. (Could be a tableschema.js shortcoming)
+- [x] [272](https://github.com/ODIQueensland/data-curator/issues/272) Primary Key is unique is not validated
+- [x] [302](https://github.com/ODIQueensland/data-curator/issues/302) Foreign key relationship is not validated
 
 ### Fix user interface for v1.0.0  
 
-- [ ] [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
-- [ ] [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
-- [ ] [129](https://github.com/ODIQueensland/data-curator/issues/129) Make Description box in Column Properties larger
-- [ ] [327](https://github.com/ODIQueensland/data-curator/issues/327) READY - Header Row Shortcut
-- [ ] [323](https://github.com/ODIQueensland/data-curator/issues/323) READY - Column Property Styling
-- [ ] [268](https://github.com/ODIQueensland/data-curator/issues/268) READY - About menu appears twice
+- [x] [321](https://github.com/ODIQueensland/data-curator/issues/321) Error message styling in Package Properties
+- [x] [317](https://github.com/ODIQueensland/data-curator/issues/317) Side and Bottom panel should push (not cover) main content 
+- [x] [129](https://github.com/ODIQueensland/data-curator/issues/129) Make Description box in Column Properties larger
+- [x] [327](https://github.com/ODIQueensland/data-curator/issues/327) READY - Header Row Shortcut
+- [x] [323](https://github.com/ODIQueensland/data-curator/issues/323) READY - Column Property Styling
+- [x] [268](https://github.com/ODIQueensland/data-curator/issues/268) READY - About menu appears twice
 
 
 ##  v1.0.0 Sign Application (support) :key:
