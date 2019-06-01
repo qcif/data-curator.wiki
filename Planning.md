@@ -1,4 +1,6 @@
-Note: Github milestones and issue have been updated to reflect this initial plan. This will change over time.
+Notes from the planning session on 10 January 2018.
+
+Github milestones and issues have been updated to reflect this initial plan. This will change over time.
 
 
 # Sequencing
